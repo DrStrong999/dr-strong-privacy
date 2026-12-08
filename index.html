@@ -36,7 +36,7 @@
 
 <div class="brand">DR STRONG</div>
 <h1>Privacy Policy</h1>
-<p class="meta">Last updated: 29 November 2026 · Version 2.3</p>
+<p class="meta">Last updated: 8 December 2026 · Version 2.4</p>
 <p>
   Your privacy matters to us. This policy explains what data the "Dr Strong"
   app collects, how it's used, who it's shared with, and how you can control
@@ -135,7 +135,7 @@
   </tr>
   <tr>
     <td>GitHub Pages</td>
-    <td>Downloading recipes, food lists and nutrient explanations</td>
+    <td>Downloading recipes, food lists, nutrient explanations, and the exercises' pictures and texts</td>
     <td>A file request — nothing about you</td>
   </tr>
   <tr>
@@ -173,6 +173,32 @@
   challenge's is deleted when you end it, and all of them when you sign out
   or delete your account; deleting the app removes them. They never leave
   your phone.
+</p>
+
+<p>
+  <strong>Friends kept on your phone:</strong> your lists of who you follow
+  and who follows you, your requests and your groups, your chats list and the
+  stories row, as last read — with the names and pictures in them — are kept
+  on your phone, so that the Friends tab shows them at once; each read
+  replaces them. Your chat messages, with their photos and voice messages,
+  are kept on your phone as our server keeps them: still locked, opened by
+  your phone's own key only when shown. A photo or voice message is kept once
+  it has been shown, or sent from your phone. What has run out — a message
+  after its 48 hours, a story after its 24 — is no longer shown, and is
+  deleted from your phone the next time you open the app. They never leave
+  your phone, and signing out or deleting your account deletes them; deleting
+  the app removes them.
+</p>
+
+<p>
+  <strong>Widgets:</strong> if you add Dr Strong's widgets to your Home Screen
+  or Lock Screen, they show today's steps, fluids and calories, from a file on
+  your phone that only the app and its widgets can open, and today's steps as
+  Apple Health counts them, read on your phone with the permission you gave
+  the app. Their figures are marked as private to iOS, which hides them where
+  it hides private data; otherwise a widget on the Lock Screen can be seen
+  without unlocking your phone. What the widgets show never leaves your
+  phone, and signing out clears it.
 </p>
 
 <p>
@@ -245,7 +271,7 @@
   <li>The app talks to our server only over an encrypted connection (HTTPS), and the server reads or changes your data only for a request that carries your sign-in and Firebase App Check's confirmation that it comes from our app.</li>
   <li>Data you choose to share (like a steps challenge or a step group) is only visible to participants who explicitly joined.</li>
   <li><strong>Chat messages are end-to-end encrypted.</strong> Your phone locks each one with a key only your phone and the other person's can make (ECDH on P-256, HKDF-SHA256, AES-256-GCM). Your private key stays in your phone's Keychain, on that phone alone — never in a backup or iCloud. Our server keeps messages locked and cannot read them; what it does see is who writes to whom and when, each message's type and size, and when it was seen.</li>
-  <li>What that does not do: the other person's key comes from our server, and the app has no way yet to compare it with them; and someone who took your phone's key could open the messages to and from it still on our server — 48 hours' worth at most.</li>
+  <li>What that does not do: the other person's key comes from our server, and the app has no way yet to compare it with them; and someone who took your phone's key could open the messages to and from it still on our server or kept on that phone — 48 hours' worth at most.</li>
   <li><strong>Stories are not end-to-end encrypted</strong>, so that they can be shown to the people you choose, and checked when reported.</li>
 </ul>
 
@@ -275,7 +301,7 @@
 <ul>
   <li><strong>Access:</strong> You can review your data at any time within the app.</li>
   <li><strong>Correction:</strong> You can edit your profile and data directly from the Settings page.</li>
-  <li><strong>Deletion:</strong> You can permanently delete your account and your personal data from inside the app — <strong>Profile → Delete account</strong>. Your data is removed from our server, and your sign-in account from Firebase. So is everything of yours in Friends: your follows either way, your groups and card, what your groups saw, your stories with who saw them, every chat message you sent or received — so it disappears from the other person's chat too — your public key and your phones' notification addresses; and the chat key on the phone you delete it from is deleted from its Keychain. So are your rows and your requests in step groups and challenges (below). If you signed in with Apple, the app also asks Apple to revoke its access to your Apple ID. Deletion is permanent and cannot be undone.</li>
+  <li><strong>Deletion:</strong> You can permanently delete your account and your personal data from inside the app — <strong>Profile → Delete account</strong>. Your data is removed from our server, and your sign-in account from Firebase. So is everything of yours in Friends: your follows either way, your groups and card, what your groups saw, your stories with who saw them, every chat message you sent or received — so it disappears from the other person's chat too — your public key and your phones' notification addresses; and the chat key on the phone you delete it from is deleted from its Keychain, with the copies of your Friends lists and chats, and their photos and voice messages, kept on that phone. So are your rows and your requests in step groups and challenges (below). If you signed in with Apple, the app also asks Apple to revoke its access to your Apple ID. Deletion is permanent and cannot be undone.</li>
   <li><strong>Data in groups you joined:</strong> The rows you published into a step group or a challenge (your name and step figures), and your requests to join a group, are removed when you leave or withdraw the request, and when you delete your account. A step group you founded then passes to the member who joined it first after you, with the requests waiting in it; if nobody else is in it, it is deleted with its requests. A challenge's dates stay for those still in it.</li>
   <li><strong>Reports:</strong> A report keeps the account ID of whoever sent it and of whoever it is about, and it stays after either account is deleted, so that deleting an account cannot erase the reports about it — and so does a copy of a reported story or message, until its 7 days end, and a stop on posting stories or sending messages. Email us about a report you sent.</li>
   <li><strong>A copy of your data:</strong> You can export everything stored in your account from inside the app — <strong>Settings → Privacy → Export my data</strong>. You receive a single JSON file, a standard format that other apps and services can read. It does not include the rows you published into groups (above), or Friends — your Walker ID, follows, groups, stories and messages; email us for those — except messages, which we cannot read.</li>
